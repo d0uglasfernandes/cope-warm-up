@@ -1,10 +1,10 @@
 """Interface texts in en/pt/es (default: English). Choose with --lang en|pt|es; the choice is saved in
-cope_treino_config.json and reused on the next runs."""
+cope_warm_up_config.json and reused on the next runs."""
 import json
 import string
 from pathlib import Path
 
-CONFIG = Path(__file__).with_name("cope_treino_config.json")
+CONFIG = Path(__file__).with_name("cope_warm_up_config.json")
 LANGS = {"en": "English", "pt": "Português (BR)", "es": "Español"}
 _COL = {code: i for i, code in enumerate(LANGS)}
 

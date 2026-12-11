@@ -20,7 +20,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-# cope-treino: personal settings (language) and recorded training data
-cope_treino_config.json
+# cope-warm-up: personal settings (language) and recorded training data
+cope_warm_up_config.json
 sessoes/
 sonda/

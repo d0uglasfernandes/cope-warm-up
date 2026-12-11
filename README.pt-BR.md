@@ -1,4 +1,4 @@
-# cope-treino
+# cope-warm-up
 
 [English](README.md) · **Português (BR)** · [Español](README.es.md)
 
@@ -61,7 +61,7 @@ Cores dos tiros no gráfico: verde = bom, cinza = parado, amarelo = cedo, vermel
 
 Inglês por padrão; também português (BR) e espanhol. Escolha com `--lang en|pt|es`
 (ex.: `.venv\Scripts\python overlay.py --lang pt`, vale também para `treino.py`). A escolha fica salva em
-`cope_treino_config.json` e é usada nas próximas execuções sem precisar repetir. Os CSVs de sessão não mudam
+`cope_warm_up_config.json` e é usada nas próximas execuções sem precisar repetir. Os CSVs de sessão não mudam
 (colunas e categorias continuam iguais, para o histórico seguir comparável).
 
 ## Resultados

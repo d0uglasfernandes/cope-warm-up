@@ -1,4 +1,4 @@
-# cope-treino
+# cope-warm-up
 
 **English** · [Português (BR)](README.pt-BR.md) · [Español](README.es.md)
 
@@ -61,7 +61,7 @@ Shot colors on the graph: green = good, gray = stopped, yellow = too soon, red =
 
 English by default; Portuguese (BR) and Spanish are also available. Choose with `--lang en|pt|es`
 (e.g. `.venv\Scripts\python overlay.py --lang pt`, also works for `treino.py`). The choice is saved in
-`cope_treino_config.json` and used on the next runs, so you don't need to repeat it. Session CSVs don't change
+`cope_warm_up_config.json` and used on the next runs, so you don't need to repeat it. Session CSVs don't change
 (columns and categories stay the same, so the history stays comparable).
 
 ## Results

@@ -1,4 +1,4 @@
-"""Fase 4 — overlay ao vivo do cope-treino (PRD §3.4/§3.6). Entrada principal.
+"""Fase 4 — overlay ao vivo do cope-warm-up (PRD §3.4/§3.6). Entrada principal.
 
     .venv\\Scripts\\python overlay.py
 CS2 com -insecure, janela sem borda. F10: inicia a sessão → encerra e mostra o resultado → volta ao ao vivo.

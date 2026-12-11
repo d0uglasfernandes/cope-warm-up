@@ -1,10 +1,10 @@
-# PRD — cope-treino (overlay de counter-strafe e spray ao vivo, para treino offline no CS2)
+# PRD — cope-warm-up (overlay de counter-strafe e spray ao vivo, para treino offline no CS2)
 
 Data: 2026-12-07 · Status: decisões fechadas (grill), implementação não iniciada · Uso: pessoal
 
 ## 1. Contexto
 
-Derivado do **Cope** (`G:\Douglas\Projetos\Cope`), que mostra velocidade, teclas e precisão de cada tiro sobre o replay de uma demo. O cope-treino faz a mesma medição **em tempo real**, no jogador local, durante treinos offline, e mostra um **resultado ao fim de cada sessão**.
+Derivado do **Cope** (`G:\Douglas\Projetos\Cope`), que mostra velocidade, teclas e precisão de cada tiro sobre o replay de uma demo. O cope-warm-up faz a mesma medição **em tempo real**, no jogador local, durante treinos offline, e mostra um **resultado ao fim de cada sessão**.
 
 Regra central (a mesma do Cope): um tiro é **preciso** quando a velocidade horizontal está **abaixo de 34% da velocidade máxima da arma em mão**.
 
@@ -104,7 +104,7 @@ Durante o treino, sem sair do jogo:
 ## 6. Fluxo do usuário
 
 1. Abrir o CS2 com `-insecure`, em janela sem borda, e carregar um mapa de treino.
-2. Rodar o cope-treino; o overlay aparece com `F10 para iniciar`.
+2. Rodar o cope-warm-up; o overlay aparece com `F10 para iniciar`.
 3. Aquecer à vontade (nada é gravado).
 4. F10 inicia a sessão; treinar com retorno a cada tiro.
 5. F10 encerra; o resultado aparece no overlay e é gravado em `sessoes.csv` + tiros brutos.
@@ -171,5 +171,5 @@ Durante o treino, sem sair do jogo:
 ## 9. Ambiente
 
 - CS2: `D:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive`, 1920×1080, janela sem borda.
-- Projeto: `G:\Douglas\Projetos\cope-treino\`.
+- Projeto: `G:\Douglas\Projetos\cope-warm-up\`.
 - Python 3.11 disponível (o padrão da máquina é 3.14).
